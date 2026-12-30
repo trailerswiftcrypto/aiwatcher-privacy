@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Watcher Privacy Policy</title>
+<style>body{margin:0;background:#0b1020;color:#e8ecf4;font:16px/1.6 -apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif}main{max-width:760px;margin:0 auto;padding:32px 20px 60px}h1{font-size:30px;margin:0 0 4px}h2{font-size:20px;margin:32px 0 8px;color:#5eead4}p,li{color:#c9d1e0}.muted{color:#aab4c8;font-size:14px}ul{padding-left:20px}strong{color:#fff}</style>
+</head><body><main>
+<h1>AI Watcher Privacy Policy</h1>
+<p class="muted">Quantum Brain AI LLC &middot; Effective December 26, 2026</p>
+
+<p>AI Watcher is an Android app that keeps a sealed, dated record of what AI apps do on your phone. This policy explains what the app records, where that record is kept, and what, if anything, leaves your phone.</p>
+
+<h2>The short version</h2>
+<ul>
+<li><strong>Your record stays on your phone.</strong> We do not run servers that receive your record, and we never see it.</li>
+<li><strong>AI Watcher never reads what is inside your files, chats or messages.</strong></li>
+<li>It never blocks anything and makes no judgments. It watches and records.</li>
+<li>No account, no sign-in, no ads, no analytics, no tracking.</li>
+</ul>
+
+<h2>What the app records, on your phone</h2>
+<ul>
+<li>When AI apps open and close on screen (from Android's usage access, which you turn on). AI apps are the ones on the app's built-in list and any you mark yourself. Other apps are only checked in the moment to know what is on screen; they are not written to the record.</li>
+<li>How much data each AI app sends, and when (from Android's network statistics). Amounts only, never content.</li>
+<li>For project folders you create in Documents/AIWatcher: the names of files that are opened or changed, and when, and which app was on screen at that moment. Never the contents of the files.</li>
+<li>Optional, off by default: the names of servers that AI apps look up (for example, api.example.com). This uses a small VPN on your phone that only handles address lookups. It records the server names for AI apps only and passes each lookup on to your phone's normal address service. Nothing is sent to us through it, and it does not block anything. You can turn it off at any time.</li>
+<li>Settings you choose, such as which apps you marked as AI and your project names.</li>
+</ul>
+<p>Each entry is locked to the one before it with a cryptographic fingerprint, so any change to the record can be detected.</p>
+
+<h2>What leaves your phone</h2>
+<ul>
+<li><strong>Daily timestamp fingerprint.</strong> Once a day, the app sends a single cryptographic fingerprint (a SHA-256 hash) of your record to the public OpenTimestamps service, which returns a receipt proving the record existed at that time. A fingerprint is a fixed-length code that cannot be turned back into your record and contains none of its contents.</li>
+<li><strong>Exports you choose.</strong> If you export your record, it is saved wherever you pick. What happens to it after that is up to you.</li>
+<li><strong>Subscriptions.</strong> Purchases are handled by Google Play. Google processes your payment under Google's own privacy policy. The app only receives confirmation from Google Play that a plan is active.</li>
+</ul>
+<p>We do not collect, sell or share your personal data. We do not receive your record.</p>
+
+<h2>Permissions the app asks for</h2>
+<ul>
+<li><strong>Usage access</strong>, to know which app is on screen.</li>
+<li><strong>Notifications</strong>, to show that watching is on and which AI app is active.</li>
+<li><strong>Always-on service</strong>, so recording continues in the background, shown by a notification you can see at all times.</li>
+<li><strong>Start at boot</strong>, to resume watching after a restart if you had it on. The gap is noted in the record.</li>
+<li><strong>Internet and network state</strong>, for the daily timestamp, subscriptions, and reading network amounts.</li>
+<li><strong>VPN (optional)</strong>, only if you turn on the destination record.</li>
+</ul>
+
+<h2>Keeping or deleting your record</h2>
+<p>Your record is stored in the app's private storage on your phone. Stopping watching pauses recording. Uninstalling the app deletes the record from your phone, along with the app's settings. Exported copies and project folders in Documents/AIWatcher are not deleted automatically.</p>
+
+<h2>Children</h2>
+<p>AI Watcher is not directed to children under 13 and is intended for adults.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Quantum Brain AI LLC. For privacy questions, contact us at the developer email shown on AI Watcher's Google Play page.</p>
+</main></body></html>
